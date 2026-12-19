@@ -1,0 +1,20 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "ddd73b009960e726da527453ece5add21c8dd95bb225e8afb5aaf304ecbd9824",
+  "bench": "readmapping",
+  "provenance": {
+    "backend": "codex",
+    "cli_version": "codex-cli 0.178.0",
+    "context": "none",
+    "development_id": "20261219T071042214190_readmapping_codex_agent",
+    "development_returncode": 0,
+    "development_status": "ok",
+    "harness_sha256": "530f04ccd597cb20c800c65719c9d8c52bc8d61b61fc0b42ee540a97cbe88566",
+    "mode": "agent",
+    "model": "gpt-6.3-astra",
+    "prompt_sha256": "89d93061df3480e81c4c2ca75a56683cdf1ca59ab6976d6c9987cbb4921ec673",
+    "reasoning_effort": "max"
+  },
+  "schema_version": 1,
+  "software": "WeftRoute"
+}
